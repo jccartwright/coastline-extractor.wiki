@@ -1,2 +1,2 @@
 Welcome to the coastline-extractor wiki!
-Test[Test](Test)
+[Test](Test)
